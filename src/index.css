@@ -1,0 +1,25 @@
+
+@import "tailwindcss";
+@theme {
+  --color-primary: #0A68FF;
+  --color-secondary: #FFFFFF;
+  --color-redLight: #FF424E;
+  --color-greenLight: #00AB56;
+  --color-bacground-body:'#F5F5FA'
+}
+
+
+@plugin "daisyui" {
+  themes: light --default;
+  root: ":root";
+  include: ;
+  exclude: ;
+  prefix: ;
+  logs: true;
+}
+
+[data-theme] {
+  --color-base-100: #F5F5FA;
+}
+
+
